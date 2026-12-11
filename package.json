@@ -1,0 +1,28 @@
+{
+  "name": "persian-subtitle-check",
+  "version": "1.0.0",
+  "description": "Offline SRT direction preview for Persian subtitles",
+  "directories": {
+    "test": "tests"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "test": "node --disable-warning=ExperimentalWarning --test tests/*.test.mts",
+    "test:browser": "playwright test"
+  },
+  "type": "module",
+  "private": true,
+  "dependencies": {
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.0",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.2",
+    "vite-plugin-singlefile": "^2.3.4"
+  }
+}
